@@ -1,9 +1,6 @@
 release/
-out/
-node_modules/
 dist/
 build/
-.vite/
-*.log
-.env
-.env.*
+out/
+*.exe
+*.asar
